@@ -1,41 +1,34 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    MovablePoint movablePoint = new MovablePoint(10, 20, 15, 25);
-    MovablePoint movablePoint2 = new MovablePoint(5, 15, 20, 30);
-    MovablePoint movablePoint3 = new MovablePoint(40, 20, 50, 60);
 
-    System.out.println("x= "+movablePoint.getX()+
-            "\ny= "+movablePoint.getY()+
-            "\nxSpeed= "+movablePoint.getxSpeed()+
-            "\nySpeed= "+movablePoint.getySpeed());
-    System.out.println("\nAfter move1:-------------------------------------------------------\n ");
-    movablePoint.moveUp();
-    movablePoint.moveDown();
-    movablePoint.moveLeft();
-    movablePoint.moveRight();
-    System.out.println("\n-------------------------------------------------------------------\n ");
+Book book=new Book("Java",100,"James");
+Movie movie=new Movie("A Haunting in Venice",90,"Agatha Christie");
+Book book2=new Book("Spring boot",150,"Phil Webb");
+Movie movie2=new Movie("Harry Potter",100,"J. K. Rowling");
 
-    System.out.println("x= "+movablePoint2.getX()+
-            "\ny= "+movablePoint2.getY()+
-            "\nxSpeed= "+movablePoint2.getxSpeed()+
-            "\nySpeed= "+movablePoint2.getySpeed());
-    System.out.println("\nAfter move2:-------------------------------------------------------\n ");
-    movablePoint2.moveUp();
-    movablePoint2.moveDown();
-    movablePoint2.moveLeft();
-    movablePoint2.moveRight();
-    System.out.println("\n-------------------------------------------------------------------\n ");
+System.out.println("\nInformation of Book1------------------------------------------\n");
+System.out.println("Name: "+book.getName()+
+        "\nPrise= "+book.getPrise()+
+        "\nAuthor: "+book.getAuthor()+
+        "\nDiscount= "+book.getDiscount());
 
-    System.out.println("x= "+movablePoint3.getX()+
-            "\ny= "+movablePoint3.getY()+
-            "\nxSpeed= "+movablePoint3.getxSpeed()+
-            "\nySpeed= "+movablePoint3.getySpeed());
-    System.out.println("\nAfter move3:-------------------------------------------------------\n ");
-    movablePoint3.moveUp();
-    movablePoint3.moveDown();
-    movablePoint3.moveLeft();
-    movablePoint3.moveRight();
+    System.out.println("\nInformation of Movie1--------------------------------------\n");
+    System.out.println("Name: "+movie.getName()+
+            "\nPrise= "+movie.getPrise()+
+            "\nDirector: "+movie.getDirector()+
+            "\nDiscount= "+movie.getDiscount());
 
+    System.out.println("\nInformation of Book2----------------------------------------\n");
+    System.out.println("Name: "+book2.getName()+
+            "\nPrise= "+book2.getPrise()+
+            "\nAuthor: "+book2.getAuthor()+
+            "\nDiscount= "+book2.getDiscount());
+
+    System.out.println("\nInformation of Movie2--------------------------------------\n");
+    System.out.println("Name: "+movie2.getName()+
+            "\nPrise= "+movie2.getPrise()+
+            "\nDirector: "+movie2.getDirector()+
+            "\nDiscount= "+movie2.getDiscount());
 
 }
